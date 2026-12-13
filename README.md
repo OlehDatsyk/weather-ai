@@ -1,5 +1,9 @@
 # Skyline - AI-Powered Weather Assistant
 
+> **Live demo:** [weather-ai-elfh.onrender.com](https://weather-ai-elfh.onrender.com) · **Repository:** [OlehDatsyk/weather-ai](https://github.com/OlehDatsyk/weather-ai)
+>
+> Hosted on Render's free plan, so the first visit after a quiet spell can take up to a minute while the service wakes up.
+
 Skyline is a full-stack weather assistant that pairs live weather data with
 an LLM (OpenAI's Responses API or Claude's Messages API) to explain
 conditions in plain language and recommend clothing, travel plans, and
